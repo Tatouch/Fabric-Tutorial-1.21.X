@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "firstmod",
+	"version": "${version}",
+	"name": "First Mod",
+	"description": "This is my first mod for learning.",
+	"authors": [
+		"Tato!"
+	],
+	"contact": {
+		"homepage": "https://tatouch.com/",
+		"sources": "https://github.com/Minecraft-Mod-Tutorials/First-Mod-1.21.X"
+	},
+	"license": "MIT",
+	"icon": "assets/firstmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.tatriel.firstmod.FirstMod"
+		],
+		"fabric-datagen": [
+			"com.tatriel.firstmod.FirstModDataGenerator"
+		],
+		"client": [
+			"com.tatriel.firstmod.FirstModClient"
+		]
+	},
+	"mixins": [
+		"firstmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
