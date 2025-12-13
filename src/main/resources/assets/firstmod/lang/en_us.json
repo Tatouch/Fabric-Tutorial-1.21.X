@@ -1,6 +1,15 @@
 {
   "item.firstmod.pink_garnet": "Pink Garnet",
+  "item.firstmod.raw_pink_garnet": "Raw Pink Garnet",
   "item.firstmod.gold_coin": "Gold Coin",
   "item.firstmod.dagger": "Dagger",
-  "item.firstmod.pork_ham": "Pork Ham"
+  "item.firstmod.pork_ham": "Pork Ham",
+  "item.firstmod.suspicious_substance": "Suspicious Substance",
+
+  "block.firstmod.pink_garnet_block": "Block of Pink Garnet",
+  "block.firstmod.raw_pink_garnet_block": "Block of Raw Pink Garnet",
+  "block.firstmod.condensed_dirt": "Condensed Dirt",
+
+  "itemgroup.firstmod.pink_garnet_items": "Pink Garnet Items",
+  "itemgroup.firstmod.first_mod_items": "First Mod Items"
 }

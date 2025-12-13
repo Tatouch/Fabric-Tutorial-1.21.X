@@ -1,5 +1,7 @@
 package com.tatriel.firstmod;
 
+import com.tatriel.firstmod.block.ModBlocks;
+import com.tatriel.firstmod.item.ModItemGroups;
 import com.tatriel.firstmod.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
@@ -13,6 +15,10 @@ public class FirstMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		ModItemGroups.registerItemGroups();
+
+
 		ModItems.registerModItems();
+		ModBlocks.registerBlocks();
 	}
 }
