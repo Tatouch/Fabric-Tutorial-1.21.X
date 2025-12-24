@@ -4,6 +4,7 @@ import com.tatriel.firstmod.FirstMod;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
+import net.minecraft.block.ExperienceDroppingBlock;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemGroups;
@@ -11,6 +12,7 @@ import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Identifier;
+import net.minecraft.util.math.intprovider.UniformIntProvider;
 
 public class ModBlocks {
     // constructor
@@ -32,7 +34,15 @@ public class ModBlocks {
     public static final Block CONDENSED_DIRT = registerModBlock(true, "condensed_dirt",
             new Block(AbstractBlock.Settings.create().sounds(BlockSoundGroup.GRASS)));
 
-    //
+    // pink garnet ore - Kaupenjoe
+    public static final Block PINK_GARNET_ORE = registerModBlock(true, "pink_garnet_ore",
+            new ExperienceDroppingBlock(UniformIntProvider.create(2, 5),
+                    AbstractBlock.Settings.create().strength(3f).requiresTool()));
+
+    // pink garnet deepslate ore - Kaupenjoe
+    public static final Block PINK_GARNET_DEEPSLATE_ORE = registerModBlock(true, "pink_garnet_deepslate_ore",
+            new ExperienceDroppingBlock(UniformIntProvider.create(3, 6),
+                    AbstractBlock.Settings.create().strength(4f).requiresTool().sounds(BlockSoundGroup.DEEPSLATE)));
 
 
     // ---- HELPER METHODS BELOW ----
